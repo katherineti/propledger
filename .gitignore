@@ -1,0 +1,5 @@
+__pycache__
+__pytest__
+.venv
+.env
+.env.example
